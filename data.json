@@ -1,14 +1,49 @@
 {
- "generated_at": "2026-11-21T21:47:56",
- "today": "2026-11-21",
+ "generated_at": "2026-11-24T20:24:12",
+ "today": "2026-11-24",
  "kpi": {
-  "sessions": 20,
-  "sets": 331,
-  "week_sets": 37,
-  "last": "2026-11-21",
+  "sessions": 21,
+  "sets": 342,
+  "week_sets": 0,
+  "last": "2026-11-22",
   "equipment": 62
  },
  "equipment": [
+  {
+   "id": "坐姿划船-B5",
+   "name": "坐姿划船（B5）",
+   "base": "坐姿划船",
+   "sub": "B5",
+   "section": "背部",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 40.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-17",
+    "value": 45.0,
+    "unit": "kg",
+    "reps": 13
+   },
+   "delta": -5.0,
+   "date": "2026-11-22",
+   "last_date": "2026-11-22",
+   "points": [
+    {
+     "date": "2026-11-17",
+     "value": 45.0,
+     "unit": "kg",
+     "reps": 13
+    },
+    {
+     "date": "2026-11-22",
+     "value": 40.0,
+     "unit": "kg",
+     "reps": 14
+    }
+   ],
+   "sessions": 2
+  },
   {
    "id": "坐姿腿推-L15",
    "name": "坐姿腿推（L15）",
@@ -179,30 +214,6 @@
     }
    ],
    "sessions": 4
-  },
-  {
-   "id": "坐姿划船-B5",
-   "name": "坐姿划船（B5）",
-   "base": "坐姿划船",
-   "sub": "B5",
-   "section": "背部",
-   "kind": "weight",
-   "unit": "kg",
-   "current": 45.0,
-   "reps": null,
-   "prev": null,
-   "delta": null,
-   "date": "2026-11-17",
-   "last_date": "2026-11-17",
-   "points": [
-    {
-     "date": "2026-11-17",
-     "value": 45.0,
-     "unit": "kg",
-     "reps": 13
-    }
-   ],
-   "sessions": 1
   },
   {
    "id": "反向飛鳥-機號待確認",
@@ -1804,53 +1815,8 @@
  ],
  "next_training": {
   "month": "2026-11",
-  "last": "2026-11-21",
+  "last": "2026-11-22",
   "groups": [
-   {
-    "label": "拉",
-    "section": "背部",
-    "count": 3,
-    "sets": 27,
-    "last": "2026-11-17",
-    "plan": [
-     {
-      "name": "背部下拉訓練機（B2）",
-      "date": "2026-11-17",
-      "sets": 3,
-      "low": 8,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "坐姿划船（B5）",
-      "date": "2026-11-17",
-      "sets": 3,
-      "low": 10,
-      "high": 12,
-      "weight": 40.0,
-      "unit": "kg"
-     },
-     {
-      "name": "反向飛鳥（機號待確認）",
-      "date": "2026-11-17",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": 25.0,
-      "unit": "kg"
-     },
-     {
-      "name": "二頭彎舉（A4）",
-      "date": "2026-11-17",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": 25.0,
-      "unit": "kg"
-     }
-    ]
-   },
    {
     "label": "推",
     "section": "胸部",
@@ -1949,42 +1915,135 @@
       "unit": null
      }
     ]
+   },
+   {
+    "label": "拉",
+    "section": "背部",
+    "count": 4,
+    "sets": 34,
+    "last": "2026-11-22",
+    "plan": [
+     {
+      "name": "高位下拉（28015，中間握位）",
+      "date": "2026-11-22",
+      "sets": 3,
+      "low": 8,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "坐姿划船（B5）",
+      "date": "2026-11-22",
+      "sets": 3,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "反向飛鳥",
+      "date": "2026-11-22",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "二頭彎舉",
+      "date": "2026-11-22",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     }
+    ]
    }
   ]
  },
  "section_compare": [
   {
    "section": "胸部",
-   "last": 12,
-   "prev": 8
+   "last": 6,
+   "prev": 6
   },
   {
    "section": "背部",
-   "last": 6,
-   "prev": 14
+   "last": 7,
+   "prev": 20
   },
   {
    "section": "腿部",
    "last": 10,
-   "prev": 31
+   "prev": 16
   },
   {
    "section": "肩部",
-   "last": 12,
-   "prev": 9
+   "last": 5,
+   "prev": 12
   },
   {
    "section": "手臂",
-   "last": 8,
-   "prev": 6
+   "last": 5,
+   "prev": 8
   },
   {
    "section": "核心",
    "last": 3,
-   "prev": 13
+   "prev": 4
   }
  ],
  "sessions": [
+  {
+   "date": "2026-11-22",
+   "parts": [
+    "背部",
+    "肩部",
+    "手臂"
+   ],
+   "sets": 11,
+   "exercises": [
+    {
+     "name": "B1 訓練機",
+     "sets": [
+      "20 × 15",
+      "16.5 × 22",
+      "20 × 14"
+     ]
+    },
+    {
+     "name": "高位下拉（28015，中間握位）",
+     "sets": [
+      "40 × 18"
+     ]
+    },
+    {
+     "name": "坐姿划船（B5）",
+     "sets": [
+      "40 × 14",
+      "40 × 12",
+      "40 × 15"
+     ]
+    },
+    {
+     "name": "反向飛鳥",
+     "sets": [
+      "26 × 14",
+      "26 × 14"
+     ]
+    },
+    {
+     "name": "二頭彎舉",
+     "sets": [
+      "25 × 12",
+      "25 × 10"
+     ]
+    }
+   ],
+   "vol": {}
+  },
   {
    "date": "2026-11-21",
    "parts": [
@@ -3134,6 +3193,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-11-22",
+   "mode": "跑步機爬坡",
+   "incline": null,
+   "speed": null,
+   "time": null,
+   "km": null,
+   "kcal": null,
+   "pr": {},
+   "note": "重訓後進行，坡度、速度及時間待確認。"
+  },
+  {
    "date": "2026-11-21",
    "mode": "走步機爬坡（Matrix）",
    "incline": 12.0,
@@ -3350,7 +3420,7 @@
  ],
  "schedule": [
   {
-   "date": "2026-11-16",
+   "date": "2026-11-23",
    "day": "一",
    "theme": "腿 A（股四＋臀）＋核心",
    "status": "missed",
@@ -3359,20 +3429,16 @@
    "sets": 0
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-11-24",
    "day": "二",
    "theme": "推：胸＋肩＋三頭",
-   "status": "done",
+   "status": "today",
    "mismatch": false,
-   "parts": [
-    "背部",
-    "肩部",
-    "手臂"
-   ],
-   "sets": 12
+   "parts": [],
+   "sets": 0
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-11-25",
    "day": "三",
    "theme": "休息",
    "status": "rest",
@@ -3381,20 +3447,16 @@
    "sets": 0
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-11-26",
    "day": "四",
    "theme": "拉：背＋二頭＋核心",
-   "status": "done",
+   "status": "upcoming",
    "mismatch": false,
-   "parts": [
-    "胸部",
-    "肩部",
-    "手臂"
-   ],
-   "sets": 12
+   "parts": [],
+   "sets": 0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-27",
    "day": "五",
    "theme": "休息",
    "status": "rest",
@@ -3403,19 +3465,16 @@
    "sets": 0
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "day": "六",
    "theme": "腿 B（後側鏈）＋核心",
-   "status": "done",
+   "status": "upcoming",
    "mismatch": false,
-   "parts": [
-    "腿部",
-    "核心"
-   ],
-   "sets": 13
+   "parts": [],
+   "sets": 0
   },
   {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "day": "日",
    "theme": "上肢輕補量（RIR 2）＋有氧",
    "status": "upcoming",
