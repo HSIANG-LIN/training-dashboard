@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-24T20:24:12",
- "today": "2026-11-24",
+ "generated_at": "2026-11-25T17:05:56",
+ "today": "2026-11-25",
  "kpi": {
   "sessions": 21,
-  "sets": 342,
+  "sets": 343,
   "week_sets": 0,
   "last": "2026-11-22",
   "equipment": 62
@@ -40,6 +40,41 @@
      "value": 40.0,
      "unit": "kg",
      "reps": 14
+    }
+   ],
+   "sessions": 2
+  },
+  {
+   "id": "二頭彎舉-A4",
+   "name": "二頭彎舉（A4）",
+   "base": "二頭彎舉",
+   "sub": "A4",
+   "section": "手臂",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 25.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-17",
+    "value": 25.0,
+    "unit": "kg",
+    "reps": 14
+   },
+   "delta": 0.0,
+   "date": "2026-11-22",
+   "last_date": "2026-11-22",
+   "points": [
+    {
+     "date": "2026-11-17",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 14
+    },
+    {
+     "date": "2026-11-22",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 12
     }
    ],
    "sessions": 2
@@ -235,30 +270,6 @@
      "value": 25.0,
      "unit": "kg",
      "reps": 13
-    }
-   ],
-   "sessions": 1
-  },
-  {
-   "id": "二頭彎舉-A4",
-   "name": "二頭彎舉（A4）",
-   "base": "二頭彎舉",
-   "sub": "A4",
-   "section": "手臂",
-   "kind": "weight",
-   "unit": "kg",
-   "current": 25.0,
-   "reps": null,
-   "prev": null,
-   "delta": null,
-   "date": "2026-11-17",
-   "last_date": "2026-11-17",
-   "points": [
-    {
-     "date": "2026-11-17",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 14
     }
    ],
    "sessions": 1
@@ -1920,11 +1931,11 @@
     "label": "拉",
     "section": "背部",
     "count": 4,
-    "sets": 34,
+    "sets": 35,
     "last": "2026-11-22",
     "plan": [
      {
-      "name": "高位下拉（28015，中間握位）",
+      "name": "背部下拉（Life Fitness B1）",
       "date": "2026-11-22",
       "sets": 3,
       "low": 8,
@@ -1938,11 +1949,11 @@
       "sets": 3,
       "low": 10,
       "high": 12,
-      "weight": null,
-      "unit": null
+      "weight": 40.0,
+      "unit": "kg"
      },
      {
-      "name": "反向飛鳥",
+      "name": "反向飛鳥（Life Fitness C1）",
       "date": "2026-11-22",
       "sets": 2,
       "low": 10,
@@ -1951,13 +1962,13 @@
       "unit": null
      },
      {
-      "name": "二頭彎舉",
+      "name": "二頭彎舉（A4）",
       "date": "2026-11-22",
       "sets": 2,
       "low": 10,
       "high": 12,
-      "weight": null,
-      "unit": null
+      "weight": 25.0,
+      "unit": "kg"
      }
     ]
    }
@@ -1971,7 +1982,7 @@
   },
   {
    "section": "背部",
-   "last": 7,
+   "last": 8,
    "prev": 20
   },
   {
@@ -2003,10 +2014,10 @@
     "肩部",
     "手臂"
    ],
-   "sets": 11,
+   "sets": 12,
    "exercises": [
     {
-     "name": "B1 訓練機",
+     "name": "背部下拉（Life Fitness B1）",
      "sets": [
       "20 × 15",
       "16.5 × 22",
@@ -2016,33 +2027,36 @@
     {
      "name": "高位下拉（28015，中間握位）",
      "sets": [
+      "40 × 15",
       "40 × 18"
      ]
     },
     {
      "name": "坐姿划船（B5）",
      "sets": [
-      "40 × 14",
-      "40 × 12",
-      "40 × 15"
+      "40 kg × 14",
+      "40 kg × 12",
+      "40 kg × 15"
      ]
     },
     {
-     "name": "反向飛鳥",
+     "name": "反向飛鳥（Life Fitness C1）",
      "sets": [
       "26 × 14",
       "26 × 14"
      ]
     },
     {
-     "name": "二頭彎舉",
+     "name": "二頭彎舉（A4）",
      "sets": [
-      "25 × 12",
-      "25 × 10"
+      "25 kg × 12",
+      "25 kg × 10"
      ]
     }
    ],
-   "vol": {}
+   "vol": {
+    "kg": 2190.0
+   }
   },
   {
    "date": "2026-11-21",
@@ -3194,14 +3208,14 @@
  "cardio": [
   {
    "date": "2026-11-22",
-   "mode": "跑步機爬坡",
-   "incline": null,
-   "speed": null,
-   "time": null,
-   "km": null,
-   "kcal": null,
+   "mode": "走步機爬坡（Matrix 9 號）",
+   "incline": 11.0,
+   "speed": 4.1,
+   "time": 51.0,
+   "km": 3.49,
+   "kcal": 435.0,
    "pr": {},
-   "note": "重訓後進行，坡度、速度及時間待確認。"
+   "note": "3.49 km，機台估算 435 大卡，坡度與速度為平均值。拉日 12 組後。"
   },
   {
    "date": "2026-11-21",
@@ -3432,7 +3446,7 @@
    "date": "2026-11-24",
    "day": "二",
    "theme": "推：胸＋肩＋三頭",
-   "status": "today",
+   "status": "missed",
    "mismatch": false,
    "parts": [],
    "sets": 0
