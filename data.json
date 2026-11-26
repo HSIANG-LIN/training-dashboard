@@ -1,14 +1,160 @@
 {
- "generated_at": "2026-11-25T22:26:49",
- "today": "2026-11-25",
+ "generated_at": "2026-11-26T22:14:34",
+ "today": "2026-11-26",
  "kpi": {
-  "sessions": 22,
-  "sets": 357,
-  "week_sets": 14,
-  "last": "2026-11-25",
+  "sessions": 23,
+  "sets": 371,
+  "week_sets": 28,
+  "last": "2026-11-26",
   "equipment": 62
  },
  "equipment": [
+  {
+   "id": "大腿外展-L10",
+   "name": "大腿外展（L10）",
+   "base": "大腿外展",
+   "sub": "L10",
+   "section": "腿部",
+   "kind": "weight",
+   "unit": "lbs",
+   "current": 105.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-14",
+    "value": 90.0,
+    "unit": "lbs",
+    "reps": 15
+   },
+   "delta": 15.0,
+   "date": "2026-11-26",
+   "last_date": "2026-11-26",
+   "points": [
+    {
+     "date": "2026-11-14",
+     "value": 90.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-26",
+     "value": 105.0,
+     "unit": "lbs",
+     "reps": 15
+    }
+   ],
+   "sessions": 2
+  },
+  {
+   "id": "大腿內收-L10",
+   "name": "大腿內收（L10）",
+   "base": "大腿內收",
+   "sub": "L10",
+   "section": "腿部",
+   "kind": "weight",
+   "unit": "lbs",
+   "current": 90.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-14",
+    "value": 90.0,
+    "unit": "lbs",
+    "reps": 15
+   },
+   "delta": 0.0,
+   "date": "2026-11-26",
+   "last_date": "2026-11-26",
+   "points": [
+    {
+     "date": "2026-11-14",
+     "value": 90.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-26",
+     "value": 90.0,
+     "unit": "lbs",
+     "reps": 12
+    }
+   ],
+   "sessions": 2
+  },
+  {
+   "id": "坐姿腿推-L15",
+   "name": "坐姿腿推（L15）",
+   "base": "坐姿腿推",
+   "sub": "L15",
+   "section": "腿部",
+   "kind": "weight",
+   "unit": "lbs",
+   "current": 100.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-21",
+    "value": 95.0,
+    "unit": "lbs",
+    "reps": 15
+   },
+   "delta": 5.0,
+   "date": "2026-11-26",
+   "last_date": "2026-11-26",
+   "points": [
+    {
+     "date": "2026-11-14",
+     "value": 100.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-21",
+     "value": 95.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-26",
+     "value": 100.0,
+     "unit": "lbs",
+     "reps": 15
+    }
+   ],
+   "sessions": 3
+  },
+  {
+   "id": "坐姿腿彎舉-L4",
+   "name": "坐姿腿彎舉（L4）",
+   "base": "坐姿腿彎舉",
+   "sub": "L4",
+   "section": "腿部",
+   "kind": "weight",
+   "unit": "lbs",
+   "current": 95.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-11-14",
+    "value": 43.0,
+    "unit": "kg",
+    "reps": 15
+   },
+   "delta": 52.0,
+   "date": "2026-11-26",
+   "last_date": "2026-11-26",
+   "points": [
+    {
+     "date": "2026-11-14",
+     "value": 43.0,
+     "unit": "kg",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-26",
+     "value": 95.0,
+     "unit": "lbs",
+     "reps": 15
+    }
+   ],
+   "sessions": 2
+  },
   {
    "id": "三頭下壓機-Triceps-Press-Life-Fitness-A10",
    "name": "三頭下壓機（Triceps Press, Life Fitness A10）",
@@ -128,41 +274,6 @@
      "value": 25.0,
      "unit": "kg",
      "reps": 12
-    }
-   ],
-   "sessions": 2
-  },
-  {
-   "id": "坐姿腿推-L15",
-   "name": "坐姿腿推（L15）",
-   "base": "坐姿腿推",
-   "sub": "L15",
-   "section": "腿部",
-   "kind": "weight",
-   "unit": "lbs",
-   "current": 95.0,
-   "reps": null,
-   "prev": {
-    "date": "2026-11-14",
-    "value": 100.0,
-    "unit": "lbs",
-    "reps": 15
-   },
-   "delta": -5.0,
-   "date": "2026-11-21",
-   "last_date": "2026-11-21",
-   "points": [
-    {
-     "date": "2026-11-14",
-     "value": 100.0,
-     "unit": "lbs",
-     "reps": 15
-    },
-    {
-     "date": "2026-11-21",
-     "value": 95.0,
-     "unit": "lbs",
-     "reps": 15
     }
    ],
    "sessions": 2
@@ -357,78 +468,6 @@
     {
      "date": "2026-11-14",
      "value": 80.0,
-     "unit": "kg",
-     "reps": 15
-    }
-   ],
-   "sessions": 1
-  },
-  {
-   "id": "大腿外展-L10",
-   "name": "大腿外展（L10）",
-   "base": "大腿外展",
-   "sub": "L10",
-   "section": "腿部",
-   "kind": "weight",
-   "unit": "lbs",
-   "current": 90.0,
-   "reps": null,
-   "prev": null,
-   "delta": null,
-   "date": "2026-11-14",
-   "last_date": "2026-11-14",
-   "points": [
-    {
-     "date": "2026-11-14",
-     "value": 90.0,
-     "unit": "lbs",
-     "reps": 15
-    }
-   ],
-   "sessions": 1
-  },
-  {
-   "id": "大腿內收-L10",
-   "name": "大腿內收（L10）",
-   "base": "大腿內收",
-   "sub": "L10",
-   "section": "腿部",
-   "kind": "weight",
-   "unit": "lbs",
-   "current": 90.0,
-   "reps": null,
-   "prev": null,
-   "delta": null,
-   "date": "2026-11-14",
-   "last_date": "2026-11-14",
-   "points": [
-    {
-     "date": "2026-11-14",
-     "value": 90.0,
-     "unit": "lbs",
-     "reps": 15
-    }
-   ],
-   "sessions": 1
-  },
-  {
-   "id": "坐姿腿彎舉-L4",
-   "name": "坐姿腿彎舉（L4）",
-   "base": "坐姿腿彎舉",
-   "sub": "L4",
-   "section": "腿部",
-   "kind": "weight",
-   "unit": "kg",
-   "current": 43.0,
-   "reps": null,
-   "prev": null,
-   "delta": null,
-   "date": "2026-11-14",
-   "last_date": "2026-11-14",
-   "points": [
-    {
-     "date": "2026-11-14",
-     "value": 43.0,
      "unit": "kg",
      "reps": 15
     }
@@ -1832,53 +1871,8 @@
  ],
  "next_training": {
   "month": "2026-11",
-  "last": "2026-11-25",
+  "last": "2026-11-26",
   "groups": [
-   {
-    "label": "腿",
-    "section": "腿部",
-    "count": 4,
-    "sets": 56,
-    "last": "2026-11-21",
-    "plan": [
-     {
-      "name": "坐姿腿推（L15）",
-      "date": "2026-11-21",
-      "sets": 3,
-      "low": 12,
-      "high": 15,
-      "weight": 95.0,
-      "unit": "lbs"
-     },
-     {
-      "name": "坐姿腿彎舉（Life Fitness L3）",
-      "date": "2026-11-21",
-      "sets": 3,
-      "low": 10,
-      "high": 15,
-      "weight": 25.0,
-      "unit": "kg"
-     },
-     {
-      "name": "腿伸機（Gym80 T1，27001）",
-      "date": "2026-11-21",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "站姿小腿訓練機",
-      "date": "2026-11-21",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": null,
-      "unit": null
-     }
-    ]
-   },
    {
     "label": "拉",
     "section": "背部",
@@ -1977,42 +1971,143 @@
       "unit": "lbs"
      }
     ]
+   },
+   {
+    "label": "腿",
+    "section": "腿部",
+    "count": 5,
+    "sets": 70,
+    "last": "2026-11-26",
+    "plan": [
+     {
+      "name": "坐姿腿推（L15）",
+      "date": "2026-11-26",
+      "sets": 3,
+      "low": 12,
+      "high": 15,
+      "weight": 100.0,
+      "unit": "lbs"
+     },
+     {
+      "name": "坐姿腿彎舉（L4）",
+      "date": "2026-11-26",
+      "sets": 3,
+      "low": 10,
+      "high": 15,
+      "weight": 95.0,
+      "unit": "lbs"
+     },
+     {
+      "name": "腿伸機（Gym80 T1，27001）",
+      "date": "2026-11-26",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "站姿小腿訓練機",
+      "date": "2026-11-26",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": null,
+      "unit": null
+     }
+    ]
    }
   ]
  },
  "section_compare": [
   {
    "section": "胸部",
-   "last": 12,
-   "prev": 6
+   "last": 6,
+   "prev": 12
   },
   {
    "section": "背部",
    "last": 8,
-   "prev": 20
+   "prev": 6
   },
   {
    "section": "腿部",
-   "last": 10,
+   "last": 24,
    "prev": 16
   },
   {
    "section": "肩部",
-   "last": 8,
+   "last": 5,
    "prev": 12
   },
   {
    "section": "手臂",
-   "last": 8,
+   "last": 5,
    "prev": 8
   },
   {
    "section": "核心",
    "last": 5,
-   "prev": 4
+   "prev": 3
   }
  ],
  "sessions": [
+  {
+   "date": "2026-11-26",
+   "parts": [
+    "腿部"
+   ],
+   "sets": 14,
+   "exercises": [
+    {
+     "name": "坐姿腿推（L15）",
+     "sets": [
+      "100 lbs × 15",
+      "100 lbs × 15",
+      "100 lbs × 15"
+     ]
+    },
+    {
+     "name": "腿伸機（Gym80 T1，27001）",
+     "sets": [
+      "45 × 15",
+      "45 × 14"
+     ]
+    },
+    {
+     "name": "坐姿腿彎舉（L4）",
+     "sets": [
+      "95 lbs × 15",
+      "95 lbs × 14",
+      "90 lbs × 15"
+     ]
+    },
+    {
+     "name": "站姿小腿訓練機",
+     "sets": [
+      "85 × 15",
+      "85 × 17"
+     ]
+    },
+    {
+     "name": "大腿內收（L10）",
+     "sets": [
+      "90 lbs × 12",
+      "90 lbs × 12"
+     ]
+    },
+    {
+     "name": "大腿外展（L10）",
+     "sets": [
+      "105 lbs × 15",
+      "105 lbs × 15"
+     ]
+    }
+   ],
+   "vol": {
+    "lbs": 13915.0
+   }
+  },
   {
    "date": "2026-11-25",
    "parts": [
@@ -3267,6 +3362,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-11-26",
+   "mode": "走步機爬坡（Matrix 8 號）",
+   "incline": 13.0,
+   "speed": 4.1,
+   "time": 28.0,
+   "km": 1.92,
+   "kcal": 254.0,
+   "pr": {},
+   "note": "1.92 km，機台估算 254 大卡，坡度與速度為平均值。腿部 14 組後。"
+  },
+  {
    "date": "2026-11-25",
    "mode": "走步機爬坡（Matrix）",
    "incline": 13.0,
@@ -3540,10 +3646,12 @@
    "date": "2026-11-26",
    "day": "四",
    "theme": "拉：背＋二頭＋核心",
-   "status": "upcoming",
-   "mismatch": false,
-   "parts": [],
-   "sets": 0
+   "status": "done",
+   "mismatch": true,
+   "parts": [
+    "腿部"
+   ],
+   "sets": 14
   },
   {
    "date": "2026-11-27",
