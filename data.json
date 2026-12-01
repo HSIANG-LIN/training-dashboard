@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T21:52:47",
- "today": "2026-11-28",
+ "generated_at": "2026-12-01T22:30:54",
+ "today": "2026-12-01",
  "kpi": {
-  "sessions": 24,
-  "sets": 389,
-  "week_sets": 46,
-  "last": "2026-11-28",
+  "sessions": 25,
+  "sets": 404,
+  "week_sets": 15,
+  "last": "2026-12-01",
   "equipment": 65
  },
  "equipment": [
@@ -1954,68 +1954,14 @@
   }
  ],
  "next_training": {
-  "month": "2026-11",
-  "last": "2026-11-28",
+  "month": "2026-12",
+  "last": "2026-12-01",
   "groups": [
-   {
-    "label": "推",
-    "section": "胸部",
-    "count": 4,
-    "sets": 26,
-    "last": "2026-11-25",
-    "plan": [
-     {
-      "name": "胸推機（Life Fitness C7）",
-      "date": "2026-11-25",
-      "sets": 3,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "飛鳥機（機號未報）",
-      "date": "2026-11-25",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "肩推機（S3）",
-      "date": "2026-11-25",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "側平舉機（S6）",
-      "date": "2026-11-28",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": 32.0,
-      "unit": "lbs"
-     },
-     {
-      "name": "三頭下壓機（Triceps Press, Life Fitness A10）",
-      "date": "2026-11-25",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": 62.5,
-      "unit": "lbs"
-     }
-    ]
-   },
    {
     "label": "腿",
     "section": "腿部",
-    "count": 5,
-    "sets": 70,
+    "count": 0,
+    "sets": 0,
     "last": "2026-11-26",
     "plan": [
      {
@@ -2059,8 +2005,8 @@
    {
     "label": "拉",
     "section": "背部",
-    "count": 5,
-    "sets": 41,
+    "count": 0,
+    "sets": 0,
     "last": "2026-11-28",
     "plan": [
      {
@@ -2100,19 +2046,73 @@
       "unit": "kg"
      }
     ]
+   },
+   {
+    "label": "推",
+    "section": "胸部",
+    "count": 1,
+    "sets": 9,
+    "last": "2026-12-01",
+    "plan": [
+     {
+      "name": "胸推機（C6）",
+      "date": "2026-12-01",
+      "sets": 3,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "飛鳥訓練機（夾胸）",
+      "date": "2026-12-01",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "肩推機（S2）",
+      "date": "2026-12-01",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "側平舉機（S6）",
+      "date": "2026-11-28",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": 32.0,
+      "unit": "lbs"
+     },
+     {
+      "name": "三頭肌訓練（A10 暫記）",
+      "date": "2026-12-01",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     }
+    ]
    }
   ]
  },
  "section_compare": [
   {
    "section": "胸部",
-   "last": 6,
-   "prev": 12
+   "last": 15,
+   "prev": 6
   },
   {
    "section": "背部",
-   "last": 14,
-   "prev": 6
+   "last": 6,
+   "prev": 8
   },
   {
    "section": "腿部",
@@ -2121,13 +2121,13 @@
   },
   {
    "section": "肩部",
-   "last": 11,
-   "prev": 12
+   "last": 12,
+   "prev": 5
   },
   {
    "section": "手臂",
-   "last": 8,
-   "prev": 8
+   "last": 9,
+   "prev": 5
   },
   {
    "section": "核心",
@@ -2136,6 +2136,58 @@
   }
  ],
  "sessions": [
+  {
+   "date": "2026-12-01",
+   "parts": [
+    "胸部",
+    "肩部",
+    "手臂"
+   ],
+   "sets": 15,
+   "exercises": [
+    {
+     "name": "胸推機（C6）",
+     "sets": [
+      "55 × 15",
+      "60 × 14",
+      "60 × 12"
+     ]
+    },
+    {
+     "name": "飛鳥訓練機（夾胸）",
+     "sets": [
+      "30 × 15",
+      "30 × 15",
+      "30 × 13"
+     ]
+    },
+    {
+     "name": "上胸訓練機（C3）",
+     "sets": [
+      "25 × 12",
+      "25 × 12",
+      "25 × 12"
+     ]
+    },
+    {
+     "name": "肩推機（S2）",
+     "sets": [
+      "25 × 8",
+      "20 × 14",
+      "20 × 13"
+     ]
+    },
+    {
+     "name": "三頭肌訓練（A10 暫記）",
+     "sets": [
+      "60 × 15",
+      "60 × 12",
+      "55 × 12"
+     ]
+    }
+   ],
+   "vol": {}
+  },
   {
    "date": "2026-11-28",
    "parts": [
@@ -3510,6 +3562,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-12-01",
+   "mode": "走步機爬坡（Matrix 17 號）",
+   "incline": 12.0,
+   "speed": 3.9,
+   "time": 31.0,
+   "km": 2.03,
+   "kcal": 264.0,
+   "pr": {},
+   "note": "2.03 km，機台估算 264 大卡，坡度與速度為平均值。胸肩三頭 15 組後。"
+  },
+  {
    "date": "2026-11-28",
    "mode": "走步機爬坡（Matrix 17 號）",
    "incline": 13.0,
@@ -3770,7 +3833,7 @@
  ],
  "schedule": [
   {
-   "date": "2026-11-23",
+   "date": "2026-11-30",
    "day": "一",
    "theme": "腿 A（股四＋臀）＋核心",
    "status": "missed",
@@ -3779,41 +3842,38 @@
    "sets": 0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-01",
    "day": "二",
    "theme": "推：胸＋肩＋三頭",
-   "status": "missed",
+   "status": "done",
+   "mismatch": false,
+   "parts": [
+    "胸部",
+    "肩部",
+    "手臂"
+   ],
+   "sets": 15
+  },
+  {
+   "date": "2026-12-02",
+   "day": "三",
+   "theme": "休息",
+   "status": "rest",
    "mismatch": false,
    "parts": [],
    "sets": 0
   },
   {
-   "date": "2026-11-25",
-   "day": "三",
-   "theme": "休息",
-   "status": "extra",
-   "mismatch": false,
-   "parts": [
-    "胸部",
-    "肩部",
-    "手臂",
-    "核心"
-   ],
-   "sets": 14
-  },
-  {
-   "date": "2026-11-26",
+   "date": "2026-12-03",
    "day": "四",
    "theme": "拉：背＋二頭＋核心",
-   "status": "done",
-   "mismatch": true,
-   "parts": [
-    "腿部"
-   ],
-   "sets": 14
+   "status": "upcoming",
+   "mismatch": false,
+   "parts": [],
+   "sets": 0
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "day": "五",
    "theme": "休息",
    "status": "rest",
@@ -3822,21 +3882,16 @@
    "sets": 0
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-12-05",
    "day": "六",
    "theme": "腿 B（後側鏈）＋核心",
-   "status": "done",
-   "mismatch": true,
-   "parts": [
-    "背部",
-    "肩部",
-    "手臂",
-    "核心"
-   ],
-   "sets": 18
+   "status": "upcoming",
+   "mismatch": false,
+   "parts": [],
+   "sets": 0
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-12-06",
    "day": "日",
    "theme": "上肢輕補量（RIR 2）＋有氧",
    "status": "upcoming",
