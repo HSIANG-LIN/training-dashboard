@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T22:43:18",
- "today": "2026-12-11",
+ "generated_at": "2026-12-12T21:46:47",
+ "today": "2026-12-12",
  "kpi": {
-  "sessions": 30,
-  "sets": 480,
-  "week_sets": 30,
-  "last": "2026-12-11",
+  "sessions": 31,
+  "sets": 496,
+  "week_sets": 46,
+  "last": "2026-12-12",
   "equipment": 67
  },
  "equipment": [
@@ -2078,62 +2078,8 @@
  ],
  "next_training": {
   "month": "2026-12",
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "groups": [
-   {
-    "label": "推",
-    "section": "胸部",
-    "count": 2,
-    "sets": 18,
-    "last": "2026-12-06",
-    "plan": [
-     {
-      "name": "胸推機（C6）",
-      "date": "2026-12-06",
-      "sets": 3,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "飛鳥訓練機（夾胸）",
-      "date": "2026-12-06",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "肩推機（S2）",
-      "date": "2026-12-01",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "側平舉（S6）",
-      "date": "2026-12-11",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": 25.0,
-      "unit": "lbs"
-     },
-     {
-      "name": "三頭肌訓練（A10）",
-      "date": "2026-12-06",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     }
-    ]
-   },
    {
     "label": "腿",
     "section": "腿部",
@@ -2223,19 +2169,73 @@
       "unit": "kg"
      }
     ]
+   },
+   {
+    "label": "推",
+    "section": "胸部",
+    "count": 3,
+    "sets": 27,
+    "last": "2026-12-12",
+    "plan": [
+     {
+      "name": "胸推機（C6）",
+      "date": "2026-12-12",
+      "sets": 3,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "飛鳥訓練機（夾胸）",
+      "date": "2026-12-12",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "肩推機（S2）",
+      "date": "2026-12-12",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "側平舉（S6）",
+      "date": "2026-12-11",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": 25.0,
+      "unit": "lbs"
+     },
+     {
+      "name": "三頭肌訓練（A10）",
+      "date": "2026-12-12",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": null,
+      "unit": null
+     }
+    ]
    }
   ]
  },
  "section_compare": [
   {
    "section": "胸部",
-   "last": 9,
+   "last": 18,
    "prev": 9
   },
   {
    "section": "背部",
-   "last": 13,
-   "prev": 6
+   "last": 6,
+   "prev": 7
   },
   {
    "section": "腿部",
@@ -2244,12 +2244,12 @@
   },
   {
    "section": "肩部",
-   "last": 12,
+   "last": 8,
    "prev": 9
   },
   {
    "section": "手臂",
-   "last": 9,
+   "last": 8,
    "prev": 6
   },
   {
@@ -2259,6 +2259,65 @@
   }
  ],
  "sessions": [
+  {
+   "date": "2026-12-12",
+   "parts": [
+    "胸部",
+    "肩部",
+    "手臂",
+    "核心"
+   ],
+   "sets": 16,
+   "exercises": [
+    {
+     "name": "胸推機（C6）",
+     "sets": [
+      "55 × 15",
+      "60 × 14",
+      "55 × 13"
+     ]
+    },
+    {
+     "name": "上胸訓練機（C3）",
+     "sets": [
+      "25 × 15",
+      "20 × 17",
+      "20 × 17"
+     ]
+    },
+    {
+     "name": "飛鳥訓練機（夾胸）",
+     "sets": [
+      "25 × 18",
+      "25 × 14",
+      "25 × 13"
+     ]
+    },
+    {
+     "name": "肩推機（S2）",
+     "sets": [
+      "20 × 14",
+      "20 × 12"
+     ]
+    },
+    {
+     "name": "三頭肌訓練（A10）",
+     "sets": [
+      "55 × 13",
+      "55 × 13"
+     ]
+    },
+    {
+     "name": "腹部訓練（AB13）",
+     "sets": [
+      "25 × 25",
+      "30 × 18",
+      "30 × 15"
+     ]
+    }
+   ],
+   "vol": {}
+  },
   {
    "date": "2026-12-11",
    "parts": [
@@ -3959,6 +4018,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-12-12",
+   "mode": "走步機爬坡（Matrix 12 號）",
+   "incline": 12.0,
+   "speed": 3.8,
+   "time": 60.0,
+   "km": 3.76,
+   "kcal": 495.0,
+   "pr": {},
+   "note": "3.76 km，機台估算495大卡，坡度與速度為平均值。重訓16組後。"
+  },
+  {
    "date": "2026-12-11",
    "mode": "走步機爬坡（Matrix 8 號）",
    "incline": 13.0,
@@ -4344,10 +4414,15 @@
    "date": "2026-12-12",
    "day": "六",
    "theme": "腿 B（後側鏈）＋核心",
-   "status": "upcoming",
-   "mismatch": false,
-   "parts": [],
-   "sets": 0
+   "status": "done",
+   "mismatch": true,
+   "parts": [
+    "胸部",
+    "肩部",
+    "手臂",
+    "核心"
+   ],
+   "sets": 16
   },
   {
    "date": "2026-12-13",
