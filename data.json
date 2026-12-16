@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:52:02",
+ "generated_at": "2026-12-16T23:52:57",
  "today": "2026-12-16",
  "kpi": {
   "sessions": 33,
@@ -4150,6 +4150,17 @@
    "kcal": null,
    "pr": {},
    "note": "2.01 km；266 kcal（器材估算）。"
+  },
+  {
+   "date": "2026-12-14",
+   "mode": "跑步機爬坡（Matrix 18）",
+   "incline": null,
+   "speed": null,
+   "time": 30.0,
+   "km": 1.86,
+   "kcal": null,
+   "pr": {},
+   "note": "1.86 km；244 kcal（器材估算）；依使用者提供照片暫歸12/14，日期待確認。"
   },
   {
    "date": "2026-12-12",
