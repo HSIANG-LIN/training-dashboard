@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T23:52:57",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T22:18:48",
+ "today": "2026-12-17",
  "kpi": {
   "sessions": 33,
   "sets": 523,
@@ -2264,7 +2264,7 @@
   {
    "section": "腿部",
    "last": 12,
-   "prev": 24
+   "prev": 12
   },
   {
    "section": "肩部",
@@ -2279,7 +2279,7 @@
   {
    "section": "核心",
    "last": 6,
-   "prev": 9
+   "prev": 6
   }
  ],
  "sessions": [
@@ -4141,6 +4141,19 @@
  ],
  "cardio": [
   {
+   "date": "2026-12-17",
+   "mode": "跑步機爬坡（Matrix 9）",
+   "incline": null,
+   "speed": null,
+   "time": 65.0,
+   "km": 4.72,
+   "kcal": null,
+   "pr": {
+    "km": true
+   },
+   "note": "4.72 km；620 kcal（器材估算）；C6 胸推熱身40、50（次數及單位未確認），右肩頂部／外側曾刺痛，回程末端緊繃，手臂自然垂放正常；取消正式重訓。坡度與速度為平均值。"
+  },
+  {
    "date": "2026-12-16",
    "mode": "跑步機爬坡（Matrix 5）",
    "incline": null,
@@ -4541,7 +4554,7 @@
    "date": "2026-12-17",
    "day": "四",
    "theme": "拉：背＋二頭＋核心",
-   "status": "upcoming",
+   "status": "today",
    "mismatch": false,
    "parts": [],
    "sets": 0
