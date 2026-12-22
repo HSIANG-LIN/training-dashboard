@@ -1,14 +1,79 @@
 {
- "generated_at": "2026-12-17T22:18:48",
- "today": "2026-12-17",
+ "generated_at": "2026-12-22T22:33:34",
+ "today": "2026-12-22",
  "kpi": {
-  "sessions": 33,
-  "sets": 523,
-  "week_sets": 27,
-  "last": "2026-12-16",
+  "sessions": 34,
+  "sets": 534,
+  "week_sets": 11,
+  "last": "2026-12-22",
   "equipment": 67
  },
  "equipment": [
+  {
+   "id": "坐姿腿推-L15",
+   "name": "坐姿腿推（L15）",
+   "base": "坐姿腿推",
+   "sub": "L15",
+   "section": "腿部",
+   "kind": "weight",
+   "unit": "lbs",
+   "current": 105.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-12-14",
+    "value": 110.0,
+    "unit": "lbs",
+    "reps": 15
+   },
+   "delta": -5.0,
+   "date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "points": [
+    {
+     "date": "2026-11-14",
+     "value": 100.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-21",
+     "value": 95.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-11-26",
+     "value": 100.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-12-03",
+     "value": 105.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-12-09",
+     "value": 105.0,
+     "unit": "lbs",
+     "reps": 16
+    },
+    {
+     "date": "2026-12-14",
+     "value": 110.0,
+     "unit": "lbs",
+     "reps": 15
+    },
+    {
+     "date": "2026-12-22",
+     "value": 105.0,
+     "unit": "lbs",
+     "reps": 15
+    }
+   ],
+   "sessions": 7
+  },
   {
    "id": "坐姿划船-B5",
    "name": "坐姿划船（B5）",
@@ -102,65 +167,6 @@
     }
    ],
    "sessions": 4
-  },
-  {
-   "id": "坐姿腿推-L15",
-   "name": "坐姿腿推（L15）",
-   "base": "坐姿腿推",
-   "sub": "L15",
-   "section": "腿部",
-   "kind": "weight",
-   "unit": "lbs",
-   "current": 110.0,
-   "reps": null,
-   "prev": {
-    "date": "2026-12-09",
-    "value": 105.0,
-    "unit": "lbs",
-    "reps": 16
-   },
-   "delta": 5.0,
-   "date": "2026-12-14",
-   "last_date": "2026-12-14",
-   "points": [
-    {
-     "date": "2026-11-14",
-     "value": 100.0,
-     "unit": "lbs",
-     "reps": 15
-    },
-    {
-     "date": "2026-11-21",
-     "value": 95.0,
-     "unit": "lbs",
-     "reps": 15
-    },
-    {
-     "date": "2026-11-26",
-     "value": 100.0,
-     "unit": "lbs",
-     "reps": 15
-    },
-    {
-     "date": "2026-12-03",
-     "value": 105.0,
-     "unit": "lbs",
-     "reps": 15
-    },
-    {
-     "date": "2026-12-09",
-     "value": 105.0,
-     "unit": "lbs",
-     "reps": 16
-    },
-    {
-     "date": "2026-12-14",
-     "value": 110.0,
-     "unit": "lbs",
-     "reps": 15
-    }
-   ],
-   "sessions": 6
   },
   {
    "id": "坐姿腿彎舉-L4",
@@ -2102,7 +2108,7 @@
  ],
  "next_training": {
   "month": "2026-12",
-  "last": "2026-12-16",
+  "last": "2026-12-22",
   "groups": [
    {
     "label": "推",
@@ -2159,51 +2165,6 @@
     ]
    },
    {
-    "label": "腿",
-    "section": "腿部",
-    "count": 3,
-    "sets": 36,
-    "last": "2026-12-14",
-    "plan": [
-     {
-      "name": "坐姿腿推（L15）",
-      "date": "2026-12-14",
-      "sets": 3,
-      "low": 12,
-      "high": 15,
-      "weight": 110.0,
-      "unit": "lbs"
-     },
-     {
-      "name": "坐姿腿彎舉（L4）",
-      "date": "2026-12-14",
-      "sets": 3,
-      "low": 10,
-      "high": 15,
-      "weight": 100.0,
-      "unit": "lbs"
-     },
-     {
-      "name": "腿伸展（T1）",
-      "date": "2026-12-14",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "站姿小腿訓練（L1）",
-      "date": "2026-12-14",
-      "sets": 2,
-      "low": 12,
-      "high": 15,
-      "weight": null,
-      "unit": null
-     }
-    ]
-   },
-   {
     "label": "拉",
     "section": "背部",
     "count": 3,
@@ -2247,42 +2208,131 @@
       "unit": null
      }
     ]
+   },
+   {
+    "label": "腿",
+    "section": "腿部",
+    "count": 4,
+    "sets": 45,
+    "last": "2026-12-22",
+    "plan": [
+     {
+      "name": "坐姿腿推（L15）",
+      "date": "2026-12-22",
+      "sets": 3,
+      "low": 12,
+      "high": 15,
+      "weight": 105.0,
+      "unit": "lbs"
+     },
+     {
+      "name": "坐姿腿彎舉（L3，Life Fitness）",
+      "date": "2026-12-22",
+      "sets": 3,
+      "low": 10,
+      "high": 15,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "腿伸展（T1）",
+      "date": "2026-12-22",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": null,
+      "unit": null
+     },
+     {
+      "name": "站姿小腿訓練（L1）",
+      "date": "2026-12-14",
+      "sets": 2,
+      "low": 12,
+      "high": 15,
+      "weight": null,
+      "unit": null
+     }
+    ]
    }
   ]
  },
  "section_compare": [
   {
    "section": "胸部",
-   "last": 9,
+   "last": 0,
    "prev": 9
   },
   {
    "section": "背部",
-   "last": 12,
-   "prev": 7
+   "last": 6,
+   "prev": 6
   },
   {
    "section": "腿部",
-   "last": 12,
-   "prev": 12
+   "last": 9,
+   "prev": 24
   },
   {
    "section": "肩部",
-   "last": 11,
-   "prev": 6
+   "last": 3,
+   "prev": 8
   },
   {
    "section": "手臂",
-   "last": 8,
-   "prev": 6
+   "last": 3,
+   "prev": 5
   },
   {
    "section": "核心",
-   "last": 6,
-   "prev": 6
+   "last": 2,
+   "prev": 9
   }
  ],
  "sessions": [
+  {
+   "date": "2026-12-22",
+   "parts": [
+    "腿部",
+    "核心"
+   ],
+   "sets": 11,
+   "exercises": [
+    {
+     "name": "腿伸展（T1）",
+     "sets": [
+      "45 × 16",
+      "45 × 15",
+      "45 × 15"
+     ]
+    },
+    {
+     "name": "坐姿腿彎舉（L3，Life Fitness）",
+     "sets": [
+      "25 × 15",
+      "25 × 15",
+      "25 × 15"
+     ]
+    },
+    {
+     "name": "坐姿腿推（L15）",
+     "sets": [
+      "105 lbs × 15",
+      "105 lbs × 15",
+      "105 lbs × 15"
+     ]
+    },
+    {
+     "name": "腹部訓練（AB13）",
+     "sets": [
+      "30 × 25",
+      "35 × 18"
+     ]
+    }
+   ],
+   "vol": {
+    "lbs": 4725.0
+   }
+  },
   {
    "date": "2026-12-16",
    "parts": [
@@ -4141,6 +4191,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-12-22",
+   "mode": "跑步機爬坡（Matrix）",
+   "incline": null,
+   "speed": null,
+   "time": 35.0,
+   "km": 2.17,
+   "kcal": null,
+   "pr": {},
+   "note": "2.17 km；280 kcal（器材估算）；坡度與速度為平均值；機台編號未完整入鏡；重訓已確認11組。"
+  },
+  {
    "date": "2026-12-17",
    "mode": "跑步機爬坡（Matrix 9）",
    "incline": null,
@@ -4517,50 +4578,46 @@
  ],
  "schedule": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "day": "一",
    "theme": "腿 A（股四＋臀）＋核心",
-   "status": "done",
-   "mismatch": false,
-   "parts": [
-    "腿部",
-    "核心"
-   ],
-   "sets": 15
-  },
-  {
-   "date": "2026-12-15",
-   "day": "二",
-   "theme": "推：胸＋肩＋三頭",
    "status": "missed",
    "mismatch": false,
    "parts": [],
    "sets": 0
   },
   {
-   "date": "2026-12-16",
-   "day": "三",
-   "theme": "休息",
-   "status": "extra",
-   "mismatch": false,
+   "date": "2026-12-22",
+   "day": "二",
+   "theme": "推：胸＋肩＋三頭",
+   "status": "done",
+   "mismatch": true,
    "parts": [
-    "背部",
-    "肩部",
-    "手臂"
+    "腿部",
+    "核心"
    ],
-   "sets": 12
+   "sets": 11
   },
   {
-   "date": "2026-12-17",
-   "day": "四",
-   "theme": "拉：背＋二頭＋核心",
-   "status": "today",
+   "date": "2026-12-23",
+   "day": "三",
+   "theme": "休息",
+   "status": "rest",
    "mismatch": false,
    "parts": [],
    "sets": 0
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
+   "day": "四",
+   "theme": "拉：背＋二頭＋核心",
+   "status": "upcoming",
+   "mismatch": false,
+   "parts": [],
+   "sets": 0
+  },
+  {
+   "date": "2026-12-25",
    "day": "五",
    "theme": "休息",
    "status": "rest",
@@ -4569,7 +4626,7 @@
    "sets": 0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-26",
    "day": "六",
    "theme": "腿 B（後側鏈）＋核心",
    "status": "upcoming",
@@ -4578,7 +4635,7 @@
    "sets": 0
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "day": "日",
    "theme": "上肢輕補量（RIR 2）＋有氧",
    "status": "upcoming",
