@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T22:33:34",
- "today": "2026-12-22",
+ "generated_at": "2026-12-23T22:09:05",
+ "today": "2026-12-23",
  "kpi": {
   "sessions": 34,
   "sets": 534,
@@ -2264,28 +2264,28 @@
   },
   {
    "section": "背部",
-   "last": 6,
-   "prev": 6
+   "last": 0,
+   "prev": 12
   },
   {
    "section": "腿部",
    "last": 9,
-   "prev": 24
+   "prev": 12
   },
   {
    "section": "肩部",
-   "last": 3,
-   "prev": 8
+   "last": 0,
+   "prev": 11
   },
   {
    "section": "手臂",
-   "last": 3,
-   "prev": 5
+   "last": 0,
+   "prev": 8
   },
   {
    "section": "核心",
    "last": 2,
-   "prev": 9
+   "prev": 6
   }
  ],
  "sessions": [
@@ -4190,6 +4190,17 @@
   }
  ],
  "cardio": [
+  {
+   "date": "2026-12-23",
+   "mode": "跑步機爬坡（Matrix 1）",
+   "incline": null,
+   "speed": null,
+   "time": 64.0,
+   "km": 4.62,
+   "kcal": null,
+   "pr": {},
+   "note": "4.62 km；640 kcal（器材估算）；純有氧日，坡度與速度為平均值。"
+  },
   {
    "date": "2026-12-22",
    "mode": "跑步機爬坡（Matrix）",
