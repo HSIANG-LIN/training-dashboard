@@ -1,14 +1,174 @@
 {
- "generated_at": "2026-12-23T22:09:05",
- "today": "2026-12-23",
+ "generated_at": "2026-12-25T22:41:30",
+ "today": "2026-12-25",
  "kpi": {
-  "sessions": 34,
-  "sets": 534,
-  "week_sets": 11,
-  "last": "2026-12-22",
-  "equipment": 67
+  "sessions": 35,
+  "sets": 546,
+  "week_sets": 23,
+  "last": "2026-12-25",
+  "equipment": 69
  },
  "equipment": [
+  {
+   "id": "高位下拉-B3",
+   "name": "高位下拉（B3）",
+   "base": "高位下拉",
+   "sub": "B3",
+   "section": "背部",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 40.0,
+   "reps": null,
+   "prev": null,
+   "delta": null,
+   "date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "points": [
+    {
+     "date": "2026-12-25",
+     "value": 40.0,
+     "unit": "kg",
+     "reps": 16
+    }
+   ],
+   "sessions": 1
+  },
+  {
+   "id": "反向飛鳥-C2",
+   "name": "反向飛鳥（C2）",
+   "base": "反向飛鳥",
+   "sub": "C2",
+   "section": "肩部",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 20.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-12-16",
+    "value": 20.0,
+    "unit": "kg",
+    "reps": 22
+   },
+   "delta": 0.0,
+   "date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "points": [
+    {
+     "date": "2026-11-28",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 12
+    },
+    {
+     "date": "2026-12-05",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 12
+    },
+    {
+     "date": "2026-12-11",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 14
+    },
+    {
+     "date": "2026-12-16",
+     "value": 20.0,
+     "unit": "kg",
+     "reps": 22
+    },
+    {
+     "date": "2026-12-25",
+     "value": 20.0,
+     "unit": "kg",
+     "reps": 20
+    }
+   ],
+   "sessions": 5
+  },
+  {
+   "id": "划船-B6",
+   "name": "划船（B6）",
+   "base": "划船",
+   "sub": "B6",
+   "section": "背部",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 16.5,
+   "reps": null,
+   "prev": null,
+   "delta": null,
+   "date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "points": [
+    {
+     "date": "2026-12-25",
+     "value": 16.5,
+     "unit": "kg",
+     "reps": 15
+    }
+   ],
+   "sessions": 1
+  },
+  {
+   "id": "二頭彎舉-A4",
+   "name": "二頭彎舉（A4）",
+   "base": "二頭彎舉",
+   "sub": "A4",
+   "section": "手臂",
+   "kind": "weight",
+   "unit": "kg",
+   "current": 25.0,
+   "reps": null,
+   "prev": {
+    "date": "2026-12-11",
+    "value": 25.0,
+    "unit": "kg",
+    "reps": 18
+   },
+   "delta": 0.0,
+   "date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "points": [
+    {
+     "date": "2026-11-17",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 14
+    },
+    {
+     "date": "2026-11-22",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 12
+    },
+    {
+     "date": "2026-11-28",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 16
+    },
+    {
+     "date": "2026-12-05",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 19
+    },
+    {
+     "date": "2026-12-11",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 18
+    },
+    {
+     "date": "2026-12-25",
+     "value": 25.0,
+     "unit": "kg",
+     "reps": 12
+    }
+   ],
+   "sessions": 6
+  },
   {
    "id": "坐姿腿推-L15",
    "name": "坐姿腿推（L15）",
@@ -122,53 +282,6 @@
    "sessions": 4
   },
   {
-   "id": "反向飛鳥-C2",
-   "name": "反向飛鳥（C2）",
-   "base": "反向飛鳥",
-   "sub": "C2",
-   "section": "肩部",
-   "kind": "weight",
-   "unit": "kg",
-   "current": 20.0,
-   "reps": null,
-   "prev": {
-    "date": "2026-12-11",
-    "value": 25.0,
-    "unit": "kg",
-    "reps": 14
-   },
-   "delta": -5.0,
-   "date": "2026-12-16",
-   "last_date": "2026-12-16",
-   "points": [
-    {
-     "date": "2026-11-28",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 12
-    },
-    {
-     "date": "2026-12-05",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 12
-    },
-    {
-     "date": "2026-12-11",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 14
-    },
-    {
-     "date": "2026-12-16",
-     "value": 20.0,
-     "unit": "kg",
-     "reps": 22
-    }
-   ],
-   "sessions": 4
-  },
-  {
    "id": "坐姿腿彎舉-L4",
    "name": "坐姿腿彎舉（L4）",
    "base": "坐姿腿彎舉",
@@ -238,59 +351,6 @@
     }
    ],
    "sessions": 1
-  },
-  {
-   "id": "二頭彎舉-A4",
-   "name": "二頭彎舉（A4）",
-   "base": "二頭彎舉",
-   "sub": "A4",
-   "section": "手臂",
-   "kind": "weight",
-   "unit": "kg",
-   "current": 25.0,
-   "reps": null,
-   "prev": {
-    "date": "2026-12-05",
-    "value": 25.0,
-    "unit": "kg",
-    "reps": 19
-   },
-   "delta": 0.0,
-   "date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "points": [
-    {
-     "date": "2026-11-17",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 14
-    },
-    {
-     "date": "2026-11-22",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 12
-    },
-    {
-     "date": "2026-11-28",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 16
-    },
-    {
-     "date": "2026-12-05",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 19
-    },
-    {
-     "date": "2026-12-11",
-     "value": 25.0,
-     "unit": "kg",
-     "reps": 18
-    }
-   ],
-   "sessions": 5
   },
   {
    "id": "Hammer-Strength-Iso-Lateral-Row",
@@ -2108,7 +2168,7 @@
  ],
  "next_training": {
   "month": "2026-12",
-  "last": "2026-12-22",
+  "last": "2026-12-25",
   "groups": [
    {
     "label": "推",
@@ -2165,51 +2225,6 @@
     ]
    },
    {
-    "label": "拉",
-    "section": "背部",
-    "count": 3,
-    "sets": 19,
-    "last": "2026-12-16",
-    "plan": [
-     {
-      "name": "高位下拉（B2）",
-      "date": "2026-12-16",
-      "sets": 3,
-      "low": 8,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     },
-     {
-      "name": "坐姿划船（B5）",
-      "date": "2026-12-16",
-      "sets": 3,
-      "low": 10,
-      "high": 12,
-      "weight": 45.0,
-      "unit": "kg"
-     },
-     {
-      "name": "反向飛鳥（C2）",
-      "date": "2026-12-16",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": 20.0,
-      "unit": "kg"
-     },
-     {
-      "name": "二頭彎舉（Life Fitness SS-BCD）",
-      "date": "2026-12-16",
-      "sets": 2,
-      "low": 10,
-      "high": 12,
-      "weight": null,
-      "unit": null
-     }
-    ]
-   },
-   {
     "label": "腿",
     "section": "腿部",
     "count": 4,
@@ -2253,6 +2268,51 @@
       "unit": null
      }
     ]
+   },
+   {
+    "label": "拉",
+    "section": "背部",
+    "count": 4,
+    "sets": 25,
+    "last": "2026-12-25",
+    "plan": [
+     {
+      "name": "高位下拉（B3）",
+      "date": "2026-12-25",
+      "sets": 3,
+      "low": 8,
+      "high": 12,
+      "weight": 40.0,
+      "unit": "kg"
+     },
+     {
+      "name": "划船（B6）",
+      "date": "2026-12-25",
+      "sets": 3,
+      "low": 10,
+      "high": 12,
+      "weight": 16.5,
+      "unit": "kg"
+     },
+     {
+      "name": "反向飛鳥（C2）",
+      "date": "2026-12-25",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": 20.0,
+      "unit": "kg"
+     },
+     {
+      "name": "二頭彎舉（A4）",
+      "date": "2026-12-25",
+      "sets": 2,
+      "low": 10,
+      "high": 12,
+      "weight": 20.0,
+      "unit": "kg"
+     }
+    ]
    }
   ]
  },
@@ -2264,8 +2324,8 @@
   },
   {
    "section": "背部",
-   "last": 0,
-   "prev": 12
+   "last": 6,
+   "prev": 6
   },
   {
    "section": "腿部",
@@ -2274,13 +2334,13 @@
   },
   {
    "section": "肩部",
-   "last": 0,
-   "prev": 11
+   "last": 3,
+   "prev": 5
   },
   {
    "section": "手臂",
-   "last": 0,
-   "prev": 8
+   "last": 3,
+   "prev": 5
   },
   {
    "section": "核心",
@@ -2289,6 +2349,52 @@
   }
  ],
  "sessions": [
+  {
+   "date": "2026-12-25",
+   "parts": [
+    "背部",
+    "肩部",
+    "手臂"
+   ],
+   "sets": 12,
+   "exercises": [
+    {
+     "name": "高位下拉（B3）",
+     "sets": [
+      "40 kg × 16",
+      "40 kg × 19",
+      "40 kg × 18"
+     ]
+    },
+    {
+     "name": "划船（B6）",
+     "sets": [
+      "16.5 kg × 15",
+      "16.5 kg × 14",
+      "16.5 kg × 14"
+     ]
+    },
+    {
+     "name": "反向飛鳥（C2）",
+     "sets": [
+      "20 kg × 20",
+      "20 kg × 18",
+      "20 kg × 18"
+     ]
+    },
+    {
+     "name": "二頭彎舉（A4）",
+     "sets": [
+      "20 kg × 23",
+      "25 kg × 12",
+      "20 kg × 15"
+     ]
+    }
+   ],
+   "vol": {
+    "kg": 5009.5
+   }
+  },
   {
    "date": "2026-12-22",
    "parts": [
@@ -4191,6 +4297,17 @@
  ],
  "cardio": [
   {
+   "date": "2026-12-25",
+   "mode": "跑步機爬坡（Matrix 9）",
+   "incline": null,
+   "speed": null,
+   "time": 37.0,
+   "km": 2.37,
+   "kcal": null,
+   "pr": {},
+   "note": "2.37 km；317 kcal（器材估算）；坡度及速度為平均值；背部與二頭訓練後。"
+  },
+  {
    "date": "2026-12-23",
    "mode": "跑步機爬坡（Matrix 1）",
    "incline": null,
@@ -4622,7 +4739,7 @@
    "date": "2026-12-24",
    "day": "四",
    "theme": "拉：背＋二頭＋核心",
-   "status": "upcoming",
+   "status": "missed",
    "mismatch": false,
    "parts": [],
    "sets": 0
@@ -4631,10 +4748,14 @@
    "date": "2026-12-25",
    "day": "五",
    "theme": "休息",
-   "status": "rest",
+   "status": "extra",
    "mismatch": false,
-   "parts": [],
-   "sets": 0
+   "parts": [
+    "背部",
+    "肩部",
+    "手臂"
+   ],
+   "sets": 12
   },
   {
    "date": "2026-12-26",
